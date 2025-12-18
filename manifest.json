@@ -1,0 +1,10 @@
+{
+  "name": "Cheer Me Up",
+  "short_name": "Cheer Me Up",
+  "description": "A gentle app to help you choose something that might help right now.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#faf7f5",
+  "theme_color": "#faf7f5",
+  "icons": []
+}
